@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+.env.example
+*.log
+dist/
+.DS_Store
+# Playwright session file holds live auth tokens - never commit.
+data/
+# Generated roster Prisma client (prisma-roster/schema.prisma).
+src/generated/
